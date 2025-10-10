@@ -1,0 +1,25 @@
+import Link from "next/link"
+import { Button } from "@/components/ui/button"
+
+export default function Navbar() {
+  return (
+    <nav className="border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+      <div className="container mx-auto px-4">
+        <div className="flex h-16 items-center justify-between">
+          <Link href="/" className="text-xl font-bold">
+            Your Brand
+          </Link>
+          <div className="flex items-center space-x-4">
+            <Link href="/about" className="text-sm hover:text-primary">
+              About
+            </Link>
+            <Link href="/contact" className="text-sm hover:text-primary">
+              Contact
+            </Link>
+            <Button size="sm">Get Started</Button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  )
+}
